@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" width="420" height="200">
+  <defs>
+    <linearGradient id="flameMain" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%"   style="stop-color:#FF0000"/>
+      <stop offset="35%"  style="stop-color:#FF6600"/>
+      <stop offset="70%"  style="stop-color:#FFCC00"/>
+      <stop offset="100%" style="stop-color:#FFFFAA"/>
+    </linearGradient>
+    <linearGradient id="flameInner" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%"   style="stop-color:#DD0033"/>
+      <stop offset="45%"  style="stop-color:#FF5500"/>
+      <stop offset="100%" style="stop-color:#FFE000"/>
+    </linearGradient>
+    <linearGradient id="flameText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   style="stop-color:#FF3300"/>
+      <stop offset="55%"  style="stop-color:#FF9900"/>
+      <stop offset="100%" style="stop-color:#FFE000"/>
+    </linearGradient>
+    <radialGradient id="baseGlow" cx="50%" cy="85%" r="50%">
+      <stop offset="0%"   style="stop-color:#FF4400;stop-opacity:0.7"/>
+      <stop offset="100%" style="stop-color:#FF0000;stop-opacity:0"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigGlow">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="420" height="200" fill="#060204" rx="16"/>
+
+  <!-- Halo у основания -->
+  <ellipse cx="100" cy="158" rx="55" ry="18"
+           fill="url(#baseGlow)" filter="url(#bigGlow)"/>
+
+  <!-- Внешнее пламя (glow) -->
+  <path d="M 68 158
+    C 66 132, 53 116, 60 89
+    C 67 65, 80 56, 82 38
+    C 91 62, 84 78, 93 94
+    C 97 77, 100 53, 100 27
+    C 103 53, 103 77, 107 94
+    C 116 78, 109 62, 118 38
+    C 120 56, 133 65, 140 89
+    C 147 116, 134 132, 132 158 Z"
+    fill="url(#flameMain)" opacity="0.3" filter="url(#bigGlow)"/>
+  <!-- Внешнее пламя (чёткое) -->
+  <path d="M 68 158
+    C 66 132, 53 116, 60 89
+    C 67 65, 80 56, 82 38
+    C 91 62, 84 78, 93 94
+    C 97 77, 100 53, 100 27
+    C 103 53, 103 77, 107 94
+    C 116 78, 109 62, 118 38
+    C 120 56, 133 65, 140 89
+    C 147 116, 134 132, 132 158 Z"
+    fill="url(#flameMain)" opacity="0.9"/>
+
+  <!-- Среднее пламя -->
+  <path d="M 79 158
+    C 77 136, 69 122, 75 101
+    C 80 86, 88 78, 90 60
+    C 96 76, 92 92, 98 107
+    C 100 89, 100 68, 100 45
+    C 100 68, 100 89, 102 107
+    C 108 92, 104 76, 110 60
+    C 112 78, 120 86, 125 101
+    C 131 122, 123 136, 121 158 Z"
+    fill="url(#flameInner)"/>
+
+  <!-- Внутреннее ядро -->
+  <path d="M 89 158
+    C 87 142, 83 129, 87 115
+    C 91 103, 96 97, 98 83
+    C 100 97, 100 111, 102 124
+    C 104 111, 104 97, 102 83
+    C 104 97, 109 103, 113 115
+    C 117 129, 113 142, 111 158 Z"
+    fill="#FFE500" filter="url(#glow)"/>
+
+  <!-- Кончик пламени -->
+  <circle cx="100" cy="29"  r="5"   fill="#FFFFFF" filter="url(#bigGlow)"/>
+  <circle cx="100" cy="29"  r="2.5" fill="#FFE000"/>
+
+  <!-- Крылья (феникс) -->
+  <path d="M 64 93 Q 42 76, 30 58" fill="none" stroke="#FF6600" stroke-width="2.2"
+        stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M 61 108 Q 37 98, 22 86" fill="none" stroke="#FF3300" stroke-width="1.8"
+        stroke-linecap="round" opacity="0.8"/>
+  <path d="M 136 93 Q 158 76, 170 58" fill="none" stroke="#FF6600" stroke-width="2.2"
+        stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M 139 108 Q 163 98, 178 86" fill="none" stroke="#FF3300" stroke-width="1.8"
+        stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Искры -->
+  <circle cx="52"  cy="68"  r="2.5" fill="#FFAA00" filter="url(#bigGlow)"/>
+  <circle cx="52"  cy="68"  r="1.2" fill="#FFEE00"/>
+  <circle cx="150" cy="72"  r="2.5" fill="#FF7700" filter="url(#bigGlow)"/>
+  <circle cx="150" cy="72"  r="1.2" fill="#FFCC00"/>
+  <circle cx="74"  cy="40"  r="2"   fill="#FFEE00" filter="url(#bigGlow)"/>
+  <circle cx="128" cy="46"  r="2"   fill="#FFCC00" filter="url(#bigGlow)"/>
+  <circle cx="40"  cy="118" r="1.5" fill="#FF4400" filter="url(#glow)"/>
+  <circle cx="162" cy="112" r="1.5" fill="#FF6600" filter="url(#glow)"/>
+
+  <!-- Wordmark -->
+  <text x="192" y="82" font-family="'Arial Black','Arial',sans-serif" font-size="40" font-weight="900"
+        fill="url(#flameText)" filter="url(#bigGlow)" opacity="0.3">FLOW</text>
+  <text x="192" y="82" font-family="'Arial Black','Arial',sans-serif" font-size="40" font-weight="900"
+        fill="url(#flameText)" filter="url(#glow)">FLOW</text>
+
+  <text x="192" y="130" font-family="'Arial Black','Arial',sans-serif" font-size="40" font-weight="900"
+        letter-spacing="9" fill="url(#flameText)" filter="url(#bigGlow)" opacity="0.3">UP</text>
+  <text x="192" y="130" font-family="'Arial Black','Arial',sans-serif" font-size="40" font-weight="900"
+        letter-spacing="9" fill="url(#flameText)" filter="url(#glow)">UP</text>
+
+  <line x1="192" y1="142" x2="402" y2="142" stroke="#FF4400" stroke-width="0.8" opacity="0.45"/>
+  <text x="192" y="157" font-family="'Arial',sans-serif" font-size="9.5" letter-spacing="2.5"
+        fill="#AA5500">IGNITE YOUR ENERGY</text>
+</svg>

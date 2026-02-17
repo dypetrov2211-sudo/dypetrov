@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLOW UP — Precision Instruments for the Serious Practitioner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ─── HEADER ──────────────────────────────────────────────────── -->
+<header id="site-header">
+  <div class="container header-inner">
+    <a href="#hero" class="logo-link">
+      <img src="logo_v1_spiral.svg" alt="FLOW UP" class="header-logo" />
+    </a>
+    <nav id="main-nav">
+      <a href="#mission">Mission</a>
+      <a href="#science">Science</a>
+      <a href="#catalog">Catalog</a>
+      <a href="#academy">Academy</a>
+      <a href="#references">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-btn" id="cart-toggle" aria-label="Open cart">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-count hidden" id="cart-count">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ─── CART DRAWER ──────────────────────────────────────────────── -->
+<aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+  <div class="cart-header">
+    <h2>Cart</h2>
+    <button class="icon-btn" id="cart-close" aria-label="Close cart">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="cart-items" id="cart-items">
+    <p class="cart-empty">Your cart is empty.</p>
+  </div>
+  <div class="cart-footer" id="cart-footer" style="display:none">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <span id="cart-total">$0</span>
+    </div>
+    <button class="btn-primary w-full" id="checkout-btn">Proceed to Checkout</button>
+  </div>
+</aside>
+<div class="overlay" id="cart-overlay"></div>
+
+<!-- ─── HERO ──────────────────────────────────────────────────────── -->
+<section id="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">30,000+ Practitioners · 40+ Countries</p>
+      <h1>Where biophysics<br>meets inner mastery.</h1>
+      <p class="hero-sub">FLOW UP stands at the convergence of ancient contemplative wisdom and 21st-century biophysics. Precision instruments for those who demand measurable results alongside transformational depth.</p>
+      <blockquote class="hero-quote">
+        "Any sufficiently advanced technology is indistinguishable from magic."
+        <cite>— Arthur C. Clarke</cite>
+      </blockquote>
+      <div class="hero-cta">
+        <a href="#catalog" class="btn-primary">Explore Catalog</a>
+        <a href="#science" class="btn-ghost">Scientific Foundation</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="logo_v1_spiral.svg" alt="FLOW UP logo" class="hero-logo" />
+    </div>
+  </div>
+</section>
+
+<!-- ─── MISSION ───────────────────────────────────────────────────── -->
+<section id="mission">
+  <div class="container">
+    <div class="section-header">
+      <h2>Our Mission</h2>
+      <p class="section-lead">FLOW UP instruments are <strong>biofield calibration devices</strong> — physical objects with precision-structured plates engineered to interact with the human bioelectromagnetic field. They do not replace practice — they amplify it.</p>
+    </div>
+
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-num">01</div>
+        <h3>Quantum Biology</h3>
+        <p>The peer-reviewed study of quantum mechanical phenomena in living systems — coherent energy transfer, quantum tunneling, and biophotonic signaling.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">02</div>
+        <h3>Biophysics of Coherence</h3>
+        <p>The science of coordinated electromagnetic self-organization in cellular networks, including heart rate variability (HRV) coherence and mitochondrial synchrony.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">03</div>
+        <h3>Chronobiology</h3>
+        <p>How the body's energy distribution follows precise circadian rhythms governed by molecular clock genes present in virtually every cell.</p>
+      </div>
+    </div>
+
+    <div class="three-props">
+      <div class="prop">Support the cultivation of mindful awareness and sustained mental clarity</div>
+      <div class="prop">Amplify the effectiveness of contemplative, energetic, and somatic practices</div>
+      <div class="prop">Help sustain measurable results across energy, relationships, prosperity, and health</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SCIENCE ───────────────────────────────────────────────────── -->
+<section id="science" class="section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>Scientific Foundation</h2>
+      <p class="section-lead">Every claim on this platform is grounded in peer-reviewed research published in <em>Nature</em>, <em>Science Advances</em>, <em>Frontiers</em>, and other top-tier journals.</p>
+    </div>
+
+    <div class="tabs">
+      <div class="tab-nav" role="tablist">
+        <button class="tab-btn active" role="tab" data-tab="biophotons">Biophotons</button>
+        <button class="tab-btn" role="tab" data-tab="quantum">Quantum Bio</button>
+        <button class="tab-btn" role="tab" data-tab="mito">Mitochondria</button>
+        <button class="tab-btn" role="tab" data-tab="heart">Heart Coherence</button>
+        <button class="tab-btn" role="tab" data-tab="neuro">Neuroplasticity</button>
+        <button class="tab-btn" role="tab" data-tab="chrono">Chronobiology</button>
+        <button class="tab-btn" role="tab" data-tab="emf">EMF Biology</button>
+        <button class="tab-btn" role="tab" data-tab="water">Water</button>
+      </div>
+
+      <div class="tab-panels">
+
+        <div class="tab-panel active" id="tab-biophotons">
+          <h3>Biophotons & the Human Biofield</h3>
+          <p>In 1992, the <strong>National Institutes of Health (NIH)</strong> formally introduced the term <em>biofield</em> to describe the endogenous electromagnetic field of the human body. Decades of subsequent research have expanded what we understand about this field and its relationship to health, cognition, and vitality.</p>
+          <h4>Ultra-Weak Photon Emission (UPE)</h4>
+          <p>Every living cell continuously emits photons at 10⁻¹ to 10⁴ photons/sec/cm². Biophoton output is directly correlated with mitochondrial density and is now proposed as a mechanism for cell-to-cell communication through synaptic interaction, microtubule networks, and quantum pathways.</p>
+          <p><strong>2024 Breakthrough:</strong> The world's first UPE imaging system for <em>in vivo</em> biological research was developed by the National Research Council Canada — now commercially available for scientific use.</p>
+          <div class="ref-block">
+            <a href="https://doi.org/10.3389/fnsys.2025.1597329" target="_blank" rel="noopener"><strong>Frontiers in Systems Neuroscience, 2025</strong> — "The concept of biophotonic signaling in the human body and brain." ↗</a>
+            <a href="https://doi.org/10.3389/fphys.2024.1348915" target="_blank" rel="noopener"><strong>Frontiers in Physiology, 2024</strong> — "Ultra weak photon emission — a brief review." ↗</a>
+            <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4654789/" target="_blank" rel="noopener"><strong>Rubik B. et al. (2015)</strong> — "Biofield Science and Healing." <em>Global Advances in Health and Medicine.</em> PMC4654789. ↗</a>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-quantum">
+          <h3>Quantum Biology</h3>
+          <p>Quantum biology is an <strong>established, peer-reviewed scientific field</strong> published in <em>Nature</em>, <em>Science Advances</em>, and <em>Frontiers in Physics</em> — studying quantum mechanical phenomena in living systems.</p>
+          <h4>Superradiance in Neural Proteins — 2024</h4>
+          <p>Researchers at Howard University's Quantum Biology Lab demonstrated that tryptophan networks within amyloid fibrils exhibit <em>quantum superradiance</em> — a quantum yield enhancement <strong>up to 5× greater</strong> than individual molecules. Proposed as a photoprotective mechanism in neural tissue.</p>
+          <h4>Quantum Tunneling in Enzyme Catalysis</h4>
+          <p>Biological enzymes achieve reaction rates exceeding classical thermal predictions through quantum mechanical tunneling — now considered a fundamental feature of biological catalysis.</p>
+          <div class="ref-block">
+            <a href="https://doi.org/10.3389/fphy.2024.1387271" target="_blank" rel="noopener"><strong>Frontiers in Physics, 2024</strong> — "Quantum-enhanced photoprotection in neuroprotein architectures." ↗</a>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-mito">
+          <h3>Mitochondrial Energy Networks</h3>
+          <p>Recent research has fundamentally revised our understanding of cellular energy — moving from a simple "power plant" model to a <strong>dynamic, self-organizing network model</strong>.</p>
+          <h4>Specialized Subpopulations — <em>Nature</em>, 2024</h4>
+          <p>Within a single cell, mitochondria self-organize into <strong>distinct functional subsets</strong>: some dedicated to ATP synthesis (OXPHOS), others to biosynthetic building blocks — regulated by fusion-fission dynamics.</p>
+          <h4>Nucleus-Mitochondria ATP Surge — <em>Nature Communications</em>, 2025</h4>
+          <p>Mechanical stress triggers rapid migration of mitochondria to the nuclear periphery, generating localized ATP surges that support chromatin remodeling and DNA damage repair — revealing a level of intracellular energy intelligence previously unknown.</p>
+          <div class="ref-block">
+            <a href="https://doi.org/10.1038/s41586-024-08146-w" target="_blank" rel="noopener"><strong>Nature, 2024</strong> — "Cellular ATP demand creates metabolically distinct subpopulations of mitochondria." Vol. 635, pp. 746–754. ↗</a>
+            <a href="https://doi.org/10.1038/s41467-025-61787-x" target="_blank" rel="noopener"><strong>Nature Communications, 2025</strong> — "Mitochondria-derived nuclear ATP surge." ↗</a>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-heart">
+          <h3>Heart Coherence</h3>
+          <p>The <strong>HeartMath Institute</strong> has produced over <strong>500 peer-reviewed and independent studies</strong> on heart-brain communication and HRV coherence.</p>
+          <h4>Global Coherence Dataset — <em>Scientific Reports</em>, 2025</h4>
+          <p>A dataset of <strong>1.8 million HRV biofeedback sessions</strong> identified the most common human coherence frequency at <strong>0.10 Hz</strong>. Positive emotional states — gratitude, care, appreciation — consistently correlated with higher coherence scores.</p>
+          <h4>HRV as Clinical Biomarker</h4>
+          <p>Synchronizing breath and heart rate at ~6 breaths/minute achieves cardiac-pulmonary coherence at 0.10 Hz — optimizing autonomic nervous system regulation. Reduced resting HRV is associated with a <strong>1.5–2.3× higher risk</strong> of major adverse cardiovascular events.</p>
+          <div class="ref-block">
+            <a href="https://doi.org/10.1038/s41598-025-87729-7" target="_blank" rel="noopener"><strong>Scientific Reports, 2025</strong> — "Heart rate variability biofeedback in a global study." Vol. 15, Article 3241. ↗</a>
+            <a href="https://www.heartmath.org/research/" target="_blank" rel="noopener"><strong>HeartMath Institute Research Library</strong> — heartmath.org/research ↗</a>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-neuro">
+          <h3>Neuroplasticity & Mindfulness</h3>
+          <p>The neuroscience of contemplative practice is one of the most robustly evidenced areas in modern psychology and neuroscience.</p>
+          <h4>Meta-Analysis of 111 RCTs — 2024</h4>
+          <p>A comprehensive meta-analysis of <strong>111 RCTs across 9,538 participants</strong> found significant improvements in executive attention, working memory accuracy, inhibition and cognitive control, and sustained attention. Effect sizes: <strong>0.257–0.643</strong> vs. waitlist controls.</p>
+          <h4>Neurobiological Mechanisms</h4>
+          <p>Mindfulness induces measurable neuroplasticity: increased prefrontal cortical thickness, reduced amygdala reactivity, improved network connectivity — detectable via MRI after just 8 weeks of MBSR practice.</p>
+          <div class="ref-block">
+            <a href="https://doi.org/10.1080/17437199.2023.2248222" target="_blank" rel="noopener"><strong>Health Psychology Review, 2024</strong> — "Mindfulness Enhances Cognitive Functioning: A Meta-Analysis of 111 RCTs." ↗</a>
+            <a href="https://doi.org/10.3390/biomedicines12112613" target="_blank" rel="noopener"><strong>Biomedicines, 2024</strong> — "Neurobiological Changes Induced by Mindfulness and Meditation." ↗</a>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-chrono">
+          <h3>Chronobiology — The Body's Energy Rhythm</h3>
+          <p>Virtually every cell contains <strong>molecular clock genes</strong> governing metabolism, hormone release, redox balance, and repair cycles in precise circadian patterns.</p>
+          <h4>Circadian Energy Distribution</h4>
+          <p>Diet-induced thermogenesis follows a circadian pattern: the same caloric intake produces a significantly greater metabolic response in the morning. Early time-restricted eating (8AM–2PM) reduced body weight while preserving lean muscle mass in a 2025 RCT.</p>
+          <h4>Circadian Disruption & Oxidative Stress</h4>
+          <p>Chronic circadian disruption is directly linked to <strong>oxidative stress accumulation</strong> and metabolic dysregulation through redox imbalance.</p>
+          <div class="ref-block">
+            <a href="https://doi.org/10.3390/nu17132135" target="_blank" rel="noopener"><strong>Nutrients, 2025</strong> — "Chrononutrition and Energy Balance." ↗</a>
+            <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10814043/" target="_blank" rel="noopener"><strong>PMC, 2024</strong> — "Circadian Rhythms, Chrononutrition, Physical Training, and Redox Homeostasis." PMC10814043. ↗</a>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-emf">
+          <h3>Electromagnetic Biology</h3>
+          <p>New peer-reviewed research has identified specific biological mechanisms by which ambient electromagnetic fields interact with cellular systems.</p>
+          <h4>Ion Forced Oscillation (IFO) Mechanism — 2025</h4>
+          <p>Extremely low-frequency (ELF) fields force mobile ions within <strong>voltage-gated ion channels</strong> to oscillate at non-physiological rates — disrupting channel gating and triggering <strong>reactive oxygen species (ROS) overproduction</strong> via mitochondrial disruption.</p>
+          <h4>RF-EMR & Central Nervous System</h4>
+          <p>Radio-frequency exposure can affect CNS performance through blood-brain barrier permeability changes, neurotransmitter alterations, calcium channel disruption, and antioxidant defense impairment.</p>
+          <div class="ref-block">
+            <a href="https://doi.org/10.3389/fpubh.2025.1585441" target="_blank" rel="noopener"><strong>Frontiers in Public Health, 2025</strong> — "A comprehensive mechanism of biological and health effects of anthropogenic ELF and wireless communication electromagnetic fields." ↗</a>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-water">
+          <h3>Water Structure in Biological Systems</h3>
+          <p>Water is not a passive solvent. It is an <strong>active structural component</strong> of cellular biology — elected Molecule of the Year 2024 by the American Society for Biochemistry and Molecular Biology.</p>
+          <h4>Subcellular Water Environments — PNAS, 2023</h4>
+          <p>Using Raman spectral imaging, researchers demonstrated that <strong>subcellular compartments maintain distinct water environments</strong> — nucleoli, lipid droplets, and cytoplasm each exhibit measurably different water dynamics.</p>
+          <h4>Water-Protein Dynamics</h4>
+          <p>Protein secondary structure directly alters water dynamics within cells. Biomolecular condensation actively controls local water availability — a key regulatory mechanism in cellular function.</p>
+          <div class="ref-block">
+            <a href="https://doi.org/10.1073/pnas.2316387120" target="_blank" rel="noopener"><strong>PNAS, 2023</strong> — "Water bend-libration as a cellular Raman imaging probe of hydration." ↗</a>
+            <a href="https://doi.org/10.3389/fcell.2024.1403037" target="_blank" rel="noopener"><strong>Frontiers in Cell and Developmental Biology, 2024</strong> — "The biophysics of water in cell biology." ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── RESULTS ────────────────────────────────────────────────────── -->
+<section id="results">
+  <div class="container">
+    <div class="section-header">
+      <h2>Documented Results</h2>
+      <p class="section-lead">Outcomes observed in peer-reviewed research on the practices and modalities integrated within the FLOW UP system.</p>
+    </div>
+    <div class="results-grid">
+      <div class="result-card">
+        <div class="result-metric">0.26–0.64</div>
+        <div class="result-label">Effect size, cognitive performance</div>
+        <p>111 RCTs · 9,538 participants — working memory, sustained attention, executive function.</p>
+        <a href="https://doi.org/10.1080/17437199.2023.2248222" target="_blank" rel="noopener" class="result-ref">Health Psychology Review, 2024 ↗</a>
+      </div>
+      <div class="result-card">
+        <div class="result-metric">0.10 Hz</div>
+        <div class="result-label">Optimal heart coherence frequency</div>
+        <p>1.8 million HRV sessions — positive emotional states correlate with higher coherence.</p>
+        <a href="https://doi.org/10.1038/s41598-025-87729-7" target="_blank" rel="noopener" class="result-ref">Scientific Reports, 2025 ↗</a>
+      </div>
+      <div class="result-card">
+        <div class="result-metric">8 weeks</div>
+        <div class="result-label">To measurable neurological change</div>
+        <p>Structural brain changes via MRI — increased prefrontal thickness, reduced amygdala reactivity.</p>
+        <a href="https://doi.org/10.3390/biomedicines12112613" target="_blank" rel="noopener" class="result-ref">Biomedicines, 2024 ↗</a>
+      </div>
+      <div class="result-card">
+        <div class="result-metric">1.5–2.3×</div>
+        <div class="result-label">Cardiovascular risk with low HRV</div>
+        <p>Reduced resting HRV associated with higher risk of major adverse cardiovascular events.</p>
+        <a href="https://www.frontiersin.org/journals/cardiovascular-medicine" target="_blank" rel="noopener" class="result-ref">Frontiers in Cardiovascular Medicine, 2025 ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOUR DIRECTIONS ────────────────────────────────────────────── -->
+<section id="directions" class="section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>Four Directions of Practice</h2>
+      <p class="section-lead">All FLOW UP devices operate across four domains — each grounded in peer-reviewed science.</p>
+    </div>
+    <div class="directions-grid">
+      <div class="direction-card">
+        <h3>Energy</h3>
+        <p class="dir-def">Personal vitality — the quantity and quality of available life force for work, creativity, and presence.</p>
+        <p class="dir-sci">Mitochondrial network research (<em>Nature</em>, 2024); UPE biophoton output (<em>Frontiers</em>, 2025); chronobiological energy distribution (<em>Nutrients</em>, 2025); HRV coherence (HeartMath).</p>
+      </div>
+      <div class="direction-card">
+        <h3>Relationships</h3>
+        <p class="dir-def">The capacity for attuned, coherent, and nourishing connection with others.</p>
+        <p class="dir-sci">Heart coherence at 0.10 Hz correlates with improved social cognition, empathic attunement, and emotional regulation (<em>Scientific Reports</em>, 2025).</p>
+      </div>
+      <div class="direction-card">
+        <h3>Prosperity</h3>
+        <p class="dir-def">The energetic substrate of focus, decision quality, and sustained effective action.</p>
+        <p class="dir-sci">Mindful attention improves executive function, working memory, and inhibition control — 111-RCT meta-analysis (<em>Health Psychology Review</em>, 2024).</p>
+      </div>
+      <div class="direction-card">
+        <h3>Health</h3>
+        <p class="dir-def">Whole-system physiological wellbeing — from cellular to systemic.</p>
+        <p class="dir-sci">MBSR cortisol reduction (2021 meta-analysis); neuroplastic brain changes (<em>Biomedicines</em>, 2024); circadian redox homeostasis (<em>PMC</em>, 2024); autonomic HRV optimization.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CATALOG ────────────────────────────────────────────────────── -->
+<section id="catalog">
+  <div class="container">
+    <div class="section-header">
+      <h2>Device Catalog</h2>
+      <p class="section-lead">Precision instruments for the serious practitioner. All prices in USD.</p>
+    </div>
+
+    <div class="catalog-grid">
+
+      <div class="product-card" id="prod-veya">
+        <div class="product-header">
+          <span class="product-num">01</span>
+          <span class="badge badge-request">Available on request</span>
+        </div>
+        <h3 class="product-name">VEYA Genium</h3>
+        <p class="product-price">$258</p>
+        <p class="product-desc">Designed to strengthen the body's adaptive reserves and immune coherence. Attunes the practitioner to natural rhythmic cycles — supporting chronobiological alignment and the opening of latent somatic and cognitive resources.</p>
+        <ul class="product-uses">
+          <li>Reinforcement of adaptive and protective systems</li>
+          <li>Attunement to natural elemental and seasonal cycles</li>
+          <li>Increased resilience to environmental stressors</li>
+          <li>Access to reserve somatic and mental capacities</li>
+        </ul>
+        <button class="btn-add" data-id="veya-genium" data-name="VEYA Genium" data-price="258">Add to Cart</button>
+      </div>
+
+      <div class="product-card" id="prod-vaal-brilliant">
+        <div class="product-header">
+          <span class="product-num">03</span>
+          <span class="badge badge-available">Available</span>
+        </div>
+        <h3 class="product-name">Vaal Dynamic Energy Brilliant</h3>
+        <p class="product-price">$203</p>
+        <p class="product-desc">For advanced practitioners who have established a dynamic practice foundation. Supports the deep integration of practice outcomes — consolidating achieved states into stable, embodied baselines rather than temporary peaks.</p>
+        <ul class="product-uses">
+          <li>Sustained "creator state" coherence (0.10 Hz HRV)</li>
+          <li>Deep integration of dynamic practice results</li>
+          <li>Enhanced leadership capacity and emotional self-regulation</li>
+          <li>Amplification of self-directed neuroplasticity</li>
+        </ul>
+        <button class="btn-add" data-id="vaal-brilliant" data-name="Vaal Dynamic Energy Brilliant" data-price="203">Add to Cart</button>
+      </div>
+
+      <div class="product-card" id="prod-vaal-light">
+        <div class="product-header">
+          <span class="product-num">04</span>
+          <span class="badge badge-available">Available</span>
+        </div>
+        <h3 class="product-name">Vaal Dynamic Energy Light</h3>
+        <p class="product-price">$101</p>
+        <p class="product-desc">A refined entry point into the Vaal Dynamic Energy series. Gentle, harmonic consolidation of practice results — for those beginning or deepening their energetic practice.</p>
+        <ul class="product-uses">
+          <li>Smooth harmonization and stabilization of practice outcomes</li>
+          <li>Energetic amplification and vitality support</li>
+          <li>Authentic self-expression and expanded presence</li>
+          <li>Foundation-building for advanced practice</li>
+        </ul>
+        <button class="btn-add" data-id="vaal-light" data-name="Vaal Dynamic Energy Light" data-price="101">Add to Cart</button>
+      </div>
+
+      <div class="product-card" id="prod-lad">
+        <div class="product-header">
+          <span class="product-num">05</span>
+          <span class="badge badge-inquire">Inquire for availability</span>
+        </div>
+        <h3 class="product-name">LAD 108</h3>
+        <p class="product-price">$13</p>
+        <p class="product-desc">Developed in response to research on electromagnetic biology. Engineered to harmonize device-generated electromagnetic emissions with the human biofield — supporting ion-channel coherence in high-EMF environments.</p>
+        <ul class="product-uses">
+          <li>Biofield harmonization near phones, computers, Wi-Fi devices</li>
+          <li>Support for voltage-gated ion channel regulation (IFO mechanism, 2025)</li>
+          <li>Reduction of subjective fatigue from device exposure</li>
+          <li>Increased perceptual clarity in digital work environments</li>
+        </ul>
+        <button class="btn-add" data-id="lad-108" data-name="LAD 108" data-price="13">Add to Cart</button>
+      </div>
+
+      <div class="product-card" id="prod-otrada">
+        <div class="product-header">
+          <span class="product-num">06</span>
+          <span class="badge badge-consult">Contact for pricing</span>
+        </div>
+        <h3 class="product-name">OTRADA</h3>
+        <p class="product-price">Contact for pricing</p>
+        <p class="product-desc">Addresses patterns of energetic depletion — the gradual drain through unbalanced relational dynamics, emotional entanglement, and psychophysiological dependencies. Supports the ANS in returning to parasympathetic dominance.</p>
+        <ul class="product-uses">
+          <li>Neutralization of chronic energetic depletion patterns</li>
+          <li>Support for release of emotional entanglements</li>
+          <li>Autonomic nervous system rebalancing (parasympathetic support)</li>
+          <li>Liberation from reactive emotional response patterns</li>
+        </ul>
+        <a href="#contact" class="btn-ghost">Request Consultation</a>
+      </div>
+
+      <div class="product-card" id="prod-ochevid">
+        <div class="product-header">
+          <span class="product-num">07</span>
+          <span class="badge badge-consult">By consultation</span>
+        </div>
+        <h3 class="product-name">OCHEVID</h3>
+        <p class="product-price">$13</p>
+        <p class="product-desc">Details and specifications are disclosed during personal consultation. By design, this device is presented and calibrated within the context of an individual session.</p>
+        <ul class="product-uses">
+          <li>Presented and calibrated in individual sessions</li>
+        </ul>
+        <a href="#contact" class="btn-ghost">Arrange Consultation</a>
+      </div>
+
+      <div class="product-card" id="prod-golden">
+        <div class="product-header">
+          <span class="product-num">08</span>
+          <span class="badge badge-available">Available</span>
+        </div>
+        <h3 class="product-name">Golden Fish 108</h3>
+        <p class="product-price">$167</p>
+        <p class="product-desc">An intention amplifier — designed to support the neurological and behavioral alignment of consciously held goals with sustained action and momentum. Drawing on coherence-intention research (Institute of Noetic Sciences, IONS).</p>
+        <ul class="product-uses">
+          <li>Alignment of intentions with neurological follow-through</li>
+          <li>Amplification of motivational states and volitional clarity</li>
+          <li>Support for embodied goal-setting practices</li>
+          <li>Integration of intention with daily energy flow</li>
+        </ul>
+        <button class="btn-add" data-id="golden-fish" data-name="Golden Fish 108" data-price="167">Add to Cart</button>
+      </div>
+
+      <div class="product-card product-card--bespoke" id="prod-theya">
+        <div class="product-header">
+          <span class="product-num">02</span>
+          <span class="badge badge-bespoke">Bespoke commission only</span>
+        </div>
+        <h3 class="product-name">THEYA WE ARE</h3>
+        <p class="product-price">From $1,302,000</p>
+        <p class="product-desc">The most advanced expression of FLOW UP biofield calibration technology. A fully personalized, single-unit device created exclusively by individual commission — calibrated to the precise biofield signature of one person. <strong>One device per person. By consultation only.</strong></p>
+        <a href="#contact" class="btn-primary">Request Private Consultation</a>
+      </div>
+
+    </div>
+
+    <p class="disclaimer">Individual results vary. FLOW UP devices are wellness and contemplative practice tools. They are not intended to diagnose, treat, cure, or prevent any medical condition. The scientific research cited refers to practices and modalities integrated within the FLOW UP system — not to claims about any specific device. Always consult a qualified healthcare provider for medical advice.</p>
+  </div>
+</section>
+
+<!-- ─── ACADEMY ────────────────────────────────────────────────────── -->
+<section id="academy" class="section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>FLOW UP Academy</h2>
+      <p class="section-lead">A 3–5 Month Immersive Transformation Program for serious practitioners — ready to develop professional competence in biofield literacy, energetic practice facilitation, and applied neuroscience of transformation.</p>
+      <p class="badge-inline">Access by personal interview only · Cohort sizes intentionally limited</p>
+    </div>
+
+    <div class="curriculum">
+      <div class="module">
+        <h4>Psychological Resilience</h4>
+        <p>NLP (Neuro-Linguistic Programming), Cognitive Behavioral Therapy foundations, coaching methodology and applied behavioral change.</p>
+      </div>
+      <div class="module">
+        <h4>Neuroscience of Practice</h4>
+        <p>Neuroplasticity, autonomic nervous system regulation, HRV biofeedback, the neuroscience of attention and intention.</p>
+      </div>
+      <div class="module">
+        <h4>Biophysics of Energy</h4>
+        <p>Chronobiology and circadian metabolic optimization, mitochondrial health, biophoton science, biofield literacy.</p>
+      </div>
+      <div class="module">
+        <h4>Applied Philosophy of Mind</h4>
+        <p>Attention architecture, intention dynamics, frameworks for conscious creation and self-directed transformation.</p>
+      </div>
+      <div class="module">
+        <h4>Physiology & Nutrition</h4>
+        <p>Chrononutrition and meal timing, metabolic optimization, redox homeostasis, sleep and recovery science.</p>
+      </div>
+      <div class="module">
+        <h4>Client Assessment</h4>
+        <p>Reading autonomic signatures and energy states, practice readiness evaluation, personalized transformation mapping.</p>
+      </div>
+    </div>
+
+    <div class="academy-footer">
+      <div class="academy-bonus">
+        <span class="bonus-label">Graduate Bonus</span>
+        <p>Each graduate receives a <strong>personalized FLOW UP bespoke device</strong> — individually commissioned and calibrated. Retail value: <strong>$4,805</strong>. Included as part of the program.</p>
+      </div>
+      <a href="#contact" class="btn-primary">Apply for Interview</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── REFERENCES ─────────────────────────────────────────────────── -->
+<section id="references">
+  <div class="container">
+    <div class="section-header">
+      <h2>Scientific References</h2>
+      <p class="section-lead">All research cited on this platform is peer-reviewed and publicly accessible.</p>
+    </div>
+    <ol class="refs-list">
+      <li><strong>Rubik B. et al.</strong> (2015). "Biofield Science and Healing: History, Terminology, and Concepts." <em>Global Advances in Health and Medicine.</em> <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4654789/" target="_blank" rel="noopener">PMC4654789 ↗</a></li>
+      <li><strong>Frontiers in Systems Neuroscience</strong> (2025). "The concept of biophotonic signaling in the human body and brain." <a href="https://doi.org/10.3389/fnsys.2025.1597329" target="_blank" rel="noopener">doi: 10.3389/fnsys.2025.1597329 ↗</a></li>
+      <li><strong>Frontiers in Physiology</strong> (2024). "Ultra weak photon emission — a brief review." <a href="https://doi.org/10.3389/fphys.2024.1348915" target="_blank" rel="noopener">doi: 10.3389/fphys.2024.1348915 ↗</a></li>
+      <li><strong>Kurian P. et al.</strong> (2024). "Quantum-enhanced photoprotection in neuroprotein architectures." <em>Frontiers in Physics.</em> <a href="https://doi.org/10.3389/fphy.2024.1387271" target="_blank" rel="noopener">doi: 10.3389/fphy.2024.1387271 ↗</a></li>
+      <li><strong>Ryu K.W., Fung T.S., Baker D.C. et al.</strong> (2024). "Cellular ATP demand creates metabolically distinct subpopulations of mitochondria." <em>Nature,</em> 635, 746–754. <a href="https://doi.org/10.1038/s41586-024-08146-w" target="_blank" rel="noopener">doi: 10.1038/s41586-024-08146-w ↗</a></li>
+      <li><strong>Nature Communications</strong> (2025). "Mitochondria-derived nuclear ATP surge protects against confinement-induced proliferation defects." <a href="https://doi.org/10.1038/s41467-025-61787-x" target="_blank" rel="noopener">doi: 10.1038/s41467-025-61787-x ↗</a></li>
+      <li><strong>HeartMath Institute</strong> (2025). "Heart rate variability biofeedback in a global study." <em>Scientific Reports,</em> 15, Article 3241. <a href="https://doi.org/10.1038/s41598-025-87729-7" target="_blank" rel="noopener">doi: 10.1038/s41598-025-87729-7 ↗</a></li>
+      <li><strong>Koncz A. et al.</strong> (2021). "Meditation interventions efficiently reduce cortisol levels of at-risk samples." <em>Health Psychology Review.</em> <a href="https://doi.org/10.1080/17437199.2020.1760727" target="_blank" rel="noopener">doi: 10.1080/17437199.2020.1760727 ↗</a></li>
+      <li><strong>Calderone A., Latella D., Impellizzeri F. et al.</strong> (2024). "Neurobiological Changes Induced by Mindfulness and Meditation." <em>Biomedicines,</em> 12(11), 2613. <a href="https://doi.org/10.3390/biomedicines12112613" target="_blank" rel="noopener">doi: 10.3390/biomedicines12112613 ↗</a></li>
+      <li><strong>Health Psychology Review</strong> (2024). "Mindfulness Enhances Cognitive Functioning: A Meta-Analysis of 111 RCTs." <a href="https://doi.org/10.1080/17437199.2023.2248222" target="_blank" rel="noopener">doi: 10.1080/17437199.2023.2248222 ↗</a></li>
+      <li><strong>Frontiers in Public Health</strong> (2025). "A comprehensive mechanism of biological and health effects of anthropogenic ELF and wireless communication electromagnetic fields." <a href="https://doi.org/10.3389/fpubh.2025.1585441" target="_blank" rel="noopener">doi: 10.3389/fpubh.2025.1585441 ↗</a></li>
+      <li><strong>PNAS</strong> (2023). "Water bend-libration as a cellular Raman imaging probe of hydration." <a href="https://doi.org/10.1073/pnas.2316387120" target="_blank" rel="noopener">doi: 10.1073/pnas.2316387120 ↗</a></li>
+      <li><strong>Frontiers in Cell and Developmental Biology</strong> (2024). "The biophysics of water in cell biology." <a href="https://doi.org/10.3389/fcell.2024.1403037" target="_blank" rel="noopener">doi: 10.3389/fcell.2024.1403037 ↗</a></li>
+      <li><strong>Nutrients</strong> (2025). "Chrononutrition and Energy Balance." <a href="https://doi.org/10.3390/nu17132135" target="_blank" rel="noopener">doi: 10.3390/nu17132135 ↗</a></li>
+      <li><strong>PMC</strong> (2024). "Circadian Rhythms, Chrononutrition, Physical Training, and Redox Homeostasis." <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10814043/" target="_blank" rel="noopener">PMC10814043 ↗</a></li>
+      <li><strong>HeartMath Institute Research Library</strong> — <a href="https://www.heartmath.org/research/" target="_blank" rel="noopener">heartmath.org/research ↗</a> (500+ peer-reviewed and independent studies)</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ─── CONTACT ────────────────────────────────────────────────────── -->
+<section id="contact" class="section-alt">
+  <div class="container contact-inner">
+    <div class="section-header">
+      <h2>Connect with FLOW UP</h2>
+      <p class="section-lead">Personal consultations available by appointment. All pricing in USD.</p>
+    </div>
+    <div class="contact-links">
+      <a href="#" class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        Telegram
+      </a>
+      <a href="#" class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        Instagram
+      </a>
+      <a href="mailto:" class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Email
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─────────────────────────────────────────────────────── -->
+<footer id="site-footer">
+  <div class="container footer-inner">
+    <img src="logo_v1_spiral.svg" alt="FLOW UP" class="footer-logo" />
+    <nav class="footer-nav">
+      <a href="#mission">Mission</a>
+      <a href="#science">Science</a>
+      <a href="#catalog">Catalog</a>
+      <a href="#academy">Academy</a>
+      <a href="#references">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="footer-tagline">Precision instruments for the serious practitioner.<br>Where biophysics meets inner mastery.</p>
+    <p class="footer-copy">&copy; 2026 FLOW UP. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ─── CHECKOUT MODAL ─────────────────────────────────────────────── -->
+<div id="checkout-modal" class="modal" aria-hidden="true">
+  <div class="modal-box">
+    <button class="icon-btn modal-close" id="modal-close" aria-label="Close">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <h2>Checkout</h2>
+    <form id="checkout-form" novalidate>
+      <div id="order-summary" class="order-summary"></div>
+      <div class="form-group">
+        <label for="cf-name">Full Name</label>
+        <input type="text" id="cf-name" placeholder="Your name" required />
+      </div>
+      <div class="form-group">
+        <label for="cf-email">Email</label>
+        <input type="email" id="cf-email" placeholder="your@email.com" required />
+      </div>
+      <div class="form-group">
+        <label for="cf-country">Country</label>
+        <input type="text" id="cf-country" placeholder="Country" required />
+      </div>
+      <div class="form-group">
+        <label>Payment Method</label>
+        <div class="payment-options">
+          <label class="pay-opt"><input type="radio" name="payment" value="card" checked /> Credit / Debit Card</label>
+          <label class="pay-opt"><input type="radio" name="payment" value="crypto" /> Cryptocurrency</label>
+          <label class="pay-opt"><input type="radio" name="payment" value="wire" /> Bank Wire</label>
+        </div>
+      </div>
+      <button type="submit" class="btn-primary w-full">Confirm Order</button>
+    </form>
+    <div id="checkout-success" class="checkout-success" style="display:none">
+      <div class="success-icon">✓</div>
+      <h3>Order Received</h3>
+      <p>Thank you. We will contact you within 24 hours to confirm your order and arrange payment.</p>
+    </div>
+  </div>
+</div>
+<div class="overlay" id="modal-overlay"></div>
+
+<script src="main.js"></script>
+</body>
+</html>

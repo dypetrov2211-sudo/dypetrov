@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%"   style="stop-color:#CC00FF"/>
+      <stop offset="50%"  style="stop-color:#0055FF"/>
+      <stop offset="100%" style="stop-color:#00EEFF"/>
+    </linearGradient>
+    <linearGradient id="g1text" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   style="stop-color:#CC00FF"/>
+      <stop offset="100%" style="stop-color:#00EEFF"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigGlow">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="400" height="200" fill="#07071A" rx="16"/>
+
+  <!-- Орбитальные кольца -->
+  <ellipse cx="95" cy="100" rx="60" ry="22"
+           fill="none" stroke="url(#g1)" stroke-width="1.6" opacity="0.65"/>
+  <ellipse cx="95" cy="100" rx="50" ry="50"
+           fill="none" stroke="url(#g1)" stroke-width="1.2" opacity="0.4"
+           transform="rotate(60 95 100)"/>
+  <ellipse cx="95" cy="100" rx="50" ry="50"
+           fill="none" stroke="url(#g1)" stroke-width="1.2" opacity="0.4"
+           transform="rotate(-60 95 100)"/>
+
+  <!-- Спираль (glow слой) -->
+  <path d="M 95 148
+    C 95 148, 118 145, 125 130
+    C 132 115, 118 100, 95 100
+    C 72 100, 58 83, 68 68
+    C 78 53, 105 52, 118 62
+    C 131 72, 130 88, 120 95"
+    fill="none" stroke="url(#g1)" stroke-width="8" stroke-linecap="round"
+    opacity="0.25" filter="url(#bigGlow)"/>
+  <!-- Спираль (чёткий слой) -->
+  <path d="M 95 148
+    C 95 148, 118 145, 125 130
+    C 132 115, 118 100, 95 100
+    C 72 100, 58 83, 68 68
+    C 78 53, 105 52, 118 62
+    C 131 72, 130 88, 120 95"
+    fill="none" stroke="url(#g1)" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Стрела вверх -->
+  <polygon points="95,42 86,60 104,60" fill="url(#g1)" filter="url(#bigGlow)"/>
+  <polygon points="95,42 86,60 104,60" fill="url(#g1)"/>
+
+  <!-- Энергетические точки -->
+  <circle cx="60"  cy="70"  r="3.5" fill="#00EEFF" filter="url(#bigGlow)"/>
+  <circle cx="60"  cy="70"  r="2"   fill="#00EEFF"/>
+  <circle cx="130" cy="128" r="3"   fill="#CC00FF" filter="url(#bigGlow)"/>
+  <circle cx="130" cy="128" r="1.5" fill="#CC00FF"/>
+  <circle cx="118" cy="56"  r="3"   fill="#00EEFF" filter="url(#bigGlow)"/>
+  <circle cx="118" cy="56"  r="1.5" fill="#00EEFF"/>
+  <circle cx="48"  cy="104" r="2"   fill="#7700FF" filter="url(#glow)"/>
+  <circle cx="78"  cy="150" r="2"   fill="#0055FF" filter="url(#glow)"/>
+
+  <!-- Wordmark -->
+  <text x="172" y="86" font-family="'Arial Black','Arial',sans-serif" font-size="42" font-weight="900"
+        letter-spacing="-1" fill="url(#g1text)" filter="url(#bigGlow)" opacity="0.4">FLOW</text>
+  <text x="172" y="86" font-family="'Arial Black','Arial',sans-serif" font-size="42" font-weight="900"
+        letter-spacing="-1" fill="url(#g1text)">FLOW</text>
+
+  <text x="172" y="138" font-family="'Arial Black','Arial',sans-serif" font-size="42" font-weight="900"
+        letter-spacing="4" fill="url(#g1text)" filter="url(#bigGlow)" opacity="0.4">UP</text>
+  <text x="172" y="138" font-family="'Arial Black','Arial',sans-serif" font-size="42" font-weight="900"
+        letter-spacing="4" fill="url(#g1text)">UP</text>
+
+  <text x="172" y="158" font-family="'Arial',sans-serif" font-size="10" letter-spacing="3"
+        fill="#7799CC">ENERGY · FLOW · RISE</text>
+</svg>

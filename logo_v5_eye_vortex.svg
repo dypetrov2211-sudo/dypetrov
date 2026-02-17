@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210">
+  <defs>
+    <linearGradient id="spiralG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   style="stop-color:#FFFFFF"/>
+      <stop offset="35%"  style="stop-color:#00DDFF"/>
+      <stop offset="100%" style="stop-color:#9900FF"/>
+    </linearGradient>
+    <linearGradient id="eyeG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   style="stop-color:#00EEFF"/>
+      <stop offset="50%"  style="stop-color:#6600FF"/>
+      <stop offset="100%" style="stop-color:#FFD700"/>
+    </linearGradient>
+    <linearGradient id="triG" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%"   style="stop-color:#FFD700;stop-opacity:0.85"/>
+      <stop offset="100%" style="stop-color:#FF6600;stop-opacity:0.1"/>
+    </linearGradient>
+    <linearGradient id="orbG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   style="stop-color:#9900FF;stop-opacity:0.7"/>
+      <stop offset="100%" style="stop-color:#00CCFF;stop-opacity:0.1"/>
+    </linearGradient>
+    <linearGradient id="textG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   style="stop-color:#00EEFF"/>
+      <stop offset="45%"  style="stop-color:#8855FF"/>
+      <stop offset="100%" style="stop-color:#FFD700"/>
+    </linearGradient>
+    <radialGradient id="innerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   style="stop-color:#1A0040;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#04040F;stop-opacity:1"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="irisClip">
+      <circle cx="95" cy="105" r="33"/>
+    </clipPath>
+  </defs>
+
+  <rect width="440" height="210" fill="#03030C" rx="18"/>
+
+  <!-- Атмосферный halo -->
+  <ellipse cx="95" cy="105" rx="70" ry="45"
+           fill="#220055" opacity="0.25" filter="url(#bigGlow)"/>
+
+  <!-- Треугольник (glow) -->
+  <polygon points="95,22 22,182 168,182"
+           fill="none" stroke="url(#triG)" stroke-width="4" opacity="0.2"
+           filter="url(#bigGlow)"/>
+  <!-- Треугольник (чёткий) -->
+  <polygon points="95,22 22,182 168,182"
+           fill="none" stroke="url(#triG)" stroke-width="1.8"
+           filter="url(#glow)"/>
+  <!-- Внутренний треугольник -->
+  <polygon points="95,38 36,170 154,170"
+           fill="none" stroke="url(#triG)" stroke-width="0.7" opacity="0.3"/>
+
+  <!-- Орбитальные кольца -->
+  <ellipse cx="95" cy="105" rx="75" ry="21"
+           fill="none" stroke="url(#orbG)" stroke-width="1.4" opacity="0.55"/>
+  <ellipse cx="95" cy="105" rx="75" ry="21"
+           fill="none" stroke="url(#orbG)" stroke-width="1.2" opacity="0.35"
+           transform="rotate(60 95 105)"/>
+  <ellipse cx="95" cy="105" rx="75" ry="21"
+           fill="none" stroke="url(#orbG)" stroke-width="1.2" opacity="0.35"
+           transform="rotate(-60 95 105)"/>
+
+  <!-- Внутренность ока -->
+  <path d="M 27,105 Q 95,60 163,105 Q 95,150 27,105 Z"
+        fill="url(#innerGlow)"/>
+
+  <!-- Спираль внутри радужки -->
+  <g clip-path="url(#irisClip)">
+    <circle cx="95" cy="105" r="33" fill="none" stroke="url(#eyeG)"
+            stroke-width="1.5" opacity="0.5"/>
+    <!-- Основная спираль (glow) -->
+    <path d="M 95,105
+             C 101,103 106,97 103,90
+             C 100,83 91,81 84,85
+             C 77,89 75,99 79,108
+             C 83,117 95,121 107,117
+             C 119,113 125,99 120,87
+             C 115,75 100,67 86,70
+             C 72,73 63,86 64,101"
+          fill="none" stroke="url(#spiralG)" stroke-width="5"
+          stroke-linecap="round" opacity="0.2" filter="url(#bigGlow)"/>
+    <!-- Основная спираль (чёткая) -->
+    <path d="M 95,105
+             C 101,103 106,97 103,90
+             C 100,83 91,81 84,85
+             C 77,89 75,99 79,108
+             C 83,117 95,121 107,117
+             C 119,113 125,99 120,87
+             C 115,75 100,67 86,70
+             C 72,73 63,86 64,101"
+          fill="none" stroke="url(#spiralG)" stroke-width="2.6"
+          stroke-linecap="round"/>
+    <!-- Вторая ветвь -->
+    <path d="M 95,105
+             C 90,108 84,114 85,121
+             C 86,128 95,130 103,126
+             C 111,122 114,111 109,102
+             C 104,93 93,89 83,93"
+          fill="none" stroke="url(#spiralG)" stroke-width="1.6"
+          stroke-linecap="round" opacity="0.65"/>
+    <!-- Ядро -->
+    <circle cx="95" cy="105" r="6.5" fill="#FFFFFF" opacity="0.95" filter="url(#bigGlow)"/>
+    <circle cx="95" cy="105" r="3"   fill="#FFD700"/>
+    <line x1="95" y1="97"  x2="95" y2="102" stroke="#FFFFFF" stroke-width="1.2" opacity="0.9"/>
+    <line x1="95" y1="108" x2="95" y2="113" stroke="#FFFFFF" stroke-width="1.2" opacity="0.9"/>
+    <line x1="87" y1="105" x2="92" y2="105" stroke="#FFFFFF" stroke-width="1.2" opacity="0.9"/>
+    <line x1="98" y1="105" x2="103" y2="105" stroke="#FFFFFF" stroke-width="1.2" opacity="0.9"/>
+  </g>
+
+  <!-- Контур ока (glow) -->
+  <path d="M 27,105 Q 95,60 163,105 Q 95,150 27,105 Z"
+        fill="none" stroke="url(#eyeG)" stroke-width="5" opacity="0.2"
+        filter="url(#bigGlow)"/>
+  <!-- Контур ока (чёткий) -->
+  <path d="M 27,105 Q 95,60 163,105 Q 95,150 27,105 Z"
+        fill="none" stroke="url(#eyeG)" stroke-width="2.5"
+        filter="url(#glow)"/>
+
+  <!-- Угловые точки -->
+  <circle cx="27"  cy="105" r="4" fill="#00EEFF" filter="url(#bigGlow)"/>
+  <circle cx="27"  cy="105" r="2" fill="#00EEFF"/>
+  <circle cx="163" cy="105" r="4" fill="#FFD700" filter="url(#bigGlow)"/>
+  <circle cx="163" cy="105" r="2" fill="#FFD700"/>
+
+  <!-- Стрела вверх -->
+  <line x1="95" y1="59" x2="95" y2="26"
+        stroke="#FFD700" stroke-width="2" filter="url(#glow)"/>
+  <polygon points="95,15 88,29 102,29"
+           fill="#FFD700" filter="url(#bigGlow)"/>
+  <polygon points="95,15 88,29 102,29" fill="#FFD700"/>
+
+  <!-- Сакральные узлы -->
+  <circle cx="95"  cy="22"  r="3.5" fill="#FFD700" filter="url(#bigGlow)"/>
+  <circle cx="95"  cy="22"  r="2"   fill="#FFD700"/>
+  <circle cx="22"  cy="182" r="3"   fill="#9900FF" filter="url(#bigGlow)"/>
+  <circle cx="22"  cy="182" r="1.5" fill="#BB00FF"/>
+  <circle cx="168" cy="182" r="3"   fill="#00EEFF" filter="url(#bigGlow)"/>
+  <circle cx="168" cy="182" r="1.5" fill="#00EEFF"/>
+
+  <!-- Частицы -->
+  <circle cx="50"  cy="68"  r="2.5" fill="#9900FF" filter="url(#bigGlow)"/>
+  <circle cx="50"  cy="68"  r="1.2" fill="#CC00FF"/>
+  <circle cx="142" cy="64"  r="2.5" fill="#00EEFF" filter="url(#bigGlow)"/>
+  <circle cx="142" cy="64"  r="1.2" fill="#00EEFF"/>
+  <circle cx="36"  cy="142" r="2"   fill="#FFD700" filter="url(#glow)"/>
+  <circle cx="158" cy="140" r="2"   fill="#9900FF" filter="url(#glow)"/>
+  <circle cx="70"  cy="48"  r="1.5" fill="#00EEFF" opacity="0.9"/>
+  <circle cx="122" cy="46"  r="1.5" fill="#FFD700" opacity="0.9"/>
+
+  <!-- Wordmark -->
+  <text x="200" y="91"
+        font-family="'Arial Black','Arial',sans-serif" font-size="44" font-weight="900"
+        letter-spacing="-1" fill="url(#textG)" filter="url(#bigGlow)" opacity="0.3">FLOW</text>
+  <text x="200" y="91"
+        font-family="'Arial Black','Arial',sans-serif" font-size="44" font-weight="900"
+        letter-spacing="-1" fill="url(#textG)" filter="url(#glow)">FLOW</text>
+
+  <text x="200" y="143"
+        font-family="'Arial Black','Arial',sans-serif" font-size="44" font-weight="900"
+        letter-spacing="8" fill="url(#textG)" filter="url(#bigGlow)" opacity="0.3">UP</text>
+  <text x="200" y="143"
+        font-family="'Arial Black','Arial',sans-serif" font-size="44" font-weight="900"
+        letter-spacing="8" fill="url(#textG)" filter="url(#glow)">UP</text>
+
+  <line x1="200" y1="154" x2="428" y2="154"
+        stroke="url(#textG)" stroke-width="0.8" opacity="0.45"/>
+  <text x="200" y="169"
+        font-family="'Arial',sans-serif" font-size="9" letter-spacing="3"
+        fill="#5566BB">VORTEX OF CONSCIOUSNESS</text>
+</svg>
